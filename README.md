@@ -1,6 +1,6 @@
 # Alexander Fenske
 
-Medieninformatik-Student (B.Sc.) an der THM Mittelhessen in Friedberg, Schwerpunkt Web- und Medientechnologien — zuvor acht Semester B.Sc. Informatik in Gießen (Schwerpunkte Java, JavaScript/TypeScript, Algorithmen).
+Medieninformatik-Student (B.Sc.) an der THM Mittelhessen in Friedberg, Schwerpunkt Web- und Medientechnologien — mit Vorkenntnissen aus einem vorherigen Informatikstudium (Schwerpunkte Java, JavaScript/TypeScript, Algorithmen).
 
 **Portfolio & Kontakt:** [afenske123.github.io](https://afenske123.github.io)
 
