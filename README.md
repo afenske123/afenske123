@@ -14,11 +14,10 @@ Medieninformatik-Student (B.Sc.) an der THM Mittelhessen in Friedberg, Schwerpun
 
 ## Projekte
 
-Alle sechs Projekte sind unten auf diesem Profil angepinnt — kurz zusammengefasst:
+Alle fünf Projekte sind unten auf diesem Profil angepinnt — kurz zusammengefasst:
 
 - **live-view-engine** — eigener Java-Webserver (Server-Sent Events) mit vier im Browser spielbaren Brettspielen und einer gemeinsamen Minimax/Alpha-Beta-KI
 - **board-games-processing** — dieselbe Spiellogik und KI wie live-view-engine, mit eigener Processing-Oberfläche statt Browser
-- **web-dev-projects** — fünf eigenständige Webprojekte in HTML/CSS/TypeScript ohne Framework
 - **text-editor** — Texteditor-Modell mit eigener Processing-Oberfläche, inkl. zweier gefundener und behobener Bugs
 - **tiel-interpreter** — Interpreter für eine kleine Programmiersprache (Scanner, Parser, AST, Evaluator)
 - **interactive-systems-server** — Java-Webserver mit Vert.x: dynamisches Rendering, REST-API, Filter, CORS
